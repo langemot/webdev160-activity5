@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Activity 5: Simple Math Operations Widget</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <h1>Activity 5: Simple Math Operations Widget</h1>
+
+    <div class="math-widget">
+
+        <div class="inputs">
+            <div class="input-group">
+                <label for="number1">Number 1</label>
+                <input type="number" id="number1" placeholder="Enter a number" />
+            </div>
+
+            <div class="operator-divider">&#8691;</div>
+
+            <div class="input-group">
+                <label for="number2">Number 2</label>
+                <input type="number" id="number2" placeholder="Enter a number" />
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="btn-add"      data-op="add">      + Add      </button>
+            <button id="btn-subtract" data-op="subtract"> - Subtract </button>
+            <button id="btn-multiply" data-op="multiply"> x Multiply </button>
+            <button id="btn-divide"   data-op="divide">   ÷ Divide   </button>
+        </div>
+
+        <div id="result" class="result">
+            Enter two numbers and choose an operation.
+        </div>
+
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
